@@ -9,3 +9,7 @@ WebVac:
 5. Included tools:
   a) Sort lines in a file
   b) remove duplicate lines
+Planned improvements include:
+ a) implementing C# asynchronous behavior 
+     // using "async" and "await"
+     // the main benefit being enclosability inside of a try block
